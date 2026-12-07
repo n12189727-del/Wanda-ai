@@ -1,17 +1,5 @@
+
 plugins {
-    id("com.android.application")
-    id("org.jetbrains.kotlin.android")
-}
-
-android {
-    namespace = "com.wanda.assistant"
-    compileSdk = 35
-
-    defaultConfig {
-        applicationId = "com.wanda.assistant"
-        minSdk = 23
-        targetSdk = 28
-        versionCode = 1
-        versionName = "0.1"
-    }
+    id("com.android.application") version "8.6.1" apply false
+    id("org.jetbrains.kotlin.android") version "2.0.21" apply false
 }

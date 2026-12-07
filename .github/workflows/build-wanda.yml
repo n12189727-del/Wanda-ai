@@ -1,4 +1,3 @@
-
 name: Build WANDA APK
 
 on:
@@ -27,10 +26,11 @@ jobs:
           gradle-version: '8.7'
 
       - name: Build WANDA APK
-        run: gradle assembleDebug
+        run: gradle --no-daemon :app:assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: WANDA-debug-APK
           path: app/build/outputs/apk/debug/app-debug.apk
+          
